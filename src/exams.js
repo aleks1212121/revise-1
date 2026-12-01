@@ -42,7 +42,7 @@ const revisionWeeks=[
  ['7–13 Dec','Disease mechanisms and the practical','Compare the clinical effects described in the two toxin lectures from memory. Revisit your practical notes and explain one observation, one conclusion it supports and one limitation. Use the TB1 revision session to check a point you found difficult.',
   ['exotoxins','endotoxins','coshh-and-risk-assessment','microbiology-practical-tb1']],
  ['14–20 Dec','Prevention, treatment and the mock','Use the slides to distinguish disinfection, sterilisation, vaccination and treatment. Try the module mock, then use peer-marking feedback to rewrite one answer with a clearer explanation.',
-  ['disinfection','sterilisation','vaccination','module-roadmap','practicals-and-workshops']],
+  ['disinfection','sterilisation','vaccination','antimicrobial-chemotherapy','practicals-and-workshops']],
  ['21–27 Dec','Recall the whole block','Split the lecture list across two short sessions. For each topic, answer one question from memory. Mark the questions you missed and return to those slides the next day.',[]],
  ['28 Dec–3 Jan','Practise both cases','For each released case, write down the clues, the concept that explains each clue, and one uncertainty. If the cases are still to come, practise with two workshop examples and repeat with the official cases on release.',[]],
  ['4–10 Jan','Mix case questions with wider TB1','Write a short answer about each case or workshop example without notes. Then answer two questions from lectures neither example covered. Check your reasoning against the slides and redo the weakest answer.',[]],

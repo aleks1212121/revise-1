@@ -25,7 +25,7 @@ const microbiology=[
  lecture('Disinfection','disinfection',[],[[7665977,'Slides']]),
  lecture('Sterilisation','sterilisation',['sterilisation'],[[7910482,'Slides']]),
  lecture('Vaccination','vaccination',['principles-of-vaccination'],[[7960425,'Slides']]),
- lecture('Antimicrobial chemotherapy','module-roadmap',[],[],'Open Week 10 on the Canvas roadmap for the latest materials.'),practical,
+ lecture('Antimicrobial chemotherapy','antimicrobial-chemotherapy',['antimicrobial-chemotherapy'],[[7969070,'Lecture slides']]),practical,
  lecture('Workshops and case-study preparation','practicals-and-workshops')
 ];
 const immunology=[
@@ -50,7 +50,7 @@ const pathology=[
  lecture('Neoplasia','neoplasia-lectures',['neoplasia'],[[7306122,'Slides']]),
  lecture('Acute and chronic inflammation','acute-and-chronic-inflammation-lecture-1-and-2',['inflammation-acute','inflammation-chronic'],[[7306353,'Lectures I & II']]),
  lecture('Epidemiology','epidemiology-lectures',['pathobiology-epidemiology'],[[7962488,'Current lecture slides']]),
- lecture('Genetics in pathobiology','genetics-lectures',['pathobiology-molecular-pathology','pathobiology-gene-therapy'],[[7306313,'Molecular pathology'],[7306296,'Gene therapy'],[7306297,'Genetics and ethics']]),
+ lecture('Genetics in pathobiology','genetics-lectures',['pathobiology-molecular-pathology','pathobiology-gene-therapy','genetics-ethics'],[[7306313,'Molecular pathology'],[7306296,'Gene therapy'],[7306297,'Genetics and ethics']]),
  lecture('Tissue processing and imaging','tissue-processing-lectures-annotated',[],[[7829689,'Processing and sectioning'],[7829690,'Staining'],[7829692,'Histochemistry'],[7829699,'Imaging and electron microscopy']]),
  lecture('Cytopathology','cytopathology-lectures-1-and-2',[],[[7306346,'Lecture I'],[7306349,'Lecture II'],[7306179,'Lecture II supplement']]),
  lecture('Exam revision','revision-sessions-and-exam-practice',[],[[7306350,'Revision slides'],[7306301,'Genetics revision']])
@@ -62,9 +62,9 @@ const physiology=[
  lecture('Heart failure','heart-failure-2',['heart-failure'],[[7912340,'Annotated slides']]),
  lecture('Reproductive physiology and embryology','reproductive-physiology-and-embryonic-development-2',['female-reproductive-physiology','embryonic-development'],[[7642415,'Embryonic development']],'Female and male reproductive physiology slides open through the lecture page.'),
  lecture('Obesity and weight-lowering drugs','obesity-and-weight-lowering-drugs',['anti-obesity-drugs'],[[7944918,'Annotated slides']]),
- lecture('Motor and sensory physiology','neurophysiology',[],[[7642412,'Motor physiology'],[7642428,'Sensory physiology'],[7642417,'Motor physiology questions']]),
+ lecture('Motor and sensory physiology','neurophysiology',['motor-physiology','sensory-physiology'],[[7973574,'Motor physiology'],[7642428,'Sensory physiology'],[7642417,'Motor physiology questions']]),
  lecture('Cardiovascular practical','cardiovascular-practical',['cardiovascular-practical','cardiovascular-practical-handout'],[[7889854,'2026–27 handout']]),
- lecture('Sensory physiology practical','sensory-physiology-practical',[],[[7642429,'Protocol'],[7641647,'Worksheet']]),
+ lecture('Sensory physiology practical','sensory-physiology-practical',['sensory-physiology-practical'],[[7642427,'Pre-practical tutorial'],[7642430,'Standard results'],[7642429,'Protocol'],[7641647,'Worksheet']]),
  lecture('Revision and practice questions','revision-combined-topics',[],[[7642386,'Neurophysiology revision']])
 ];
 const stats=[

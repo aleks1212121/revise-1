@@ -57,6 +57,12 @@ let authEmail='',authPending='';
 let authClient=null,accountUser=null,syncEngine=null,accountReady=false,accountError='',authNotice='',authWorking=false,recovering=false;
 let syncState='local',syncLabel='Saved on this device',identityQueue=Promise.resolve();
 const bundledLectures=[
+ {"revision": 1, "id": "genetics-ethics", "label": "Genetics and Ethics"},
+ {"revision": 1, "id": "he-staining-practical", "label": "H&E Staining and Brightfield Microscopy"},
+ {"revision": 1, "id": "motor-physiology", "label": "Motor Physiology"},
+ {"revision": 1, "id": "sensory-physiology", "label": "Sensory Physiology"},
+ {"revision": 1, "id": "sensory-physiology-practical", "label": "Sensory Physiology Practical"},
+ {"revision": 1, "id": "antimicrobial-chemotherapy", "label": "Principles of Antimicrobial Chemotherapy"},
  {"revision": 2, "id": "chromosomal-abnormalities-2", "label": "Chromosomal Abnormalities II"},
  {"revision": 2, "id": "pathobiology-epidemiology", "label": "Epidemiology I & II"},
  {"revision": 2, "id": "pathobiology-molecular-pathology", "label": "Molecular Pathology & Precision Medicine"},
